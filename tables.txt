@@ -1,0 +1,6 @@
+Movie:
+	movie_id (PK), title, language, format (2D/3D), certification (UA/A)
+Theater:
+	theater_id (PK), name, location
+Show:
+	show_id (PK), theater_id (FK), movie_id (FK), start_time, audio_tech (Dolby 7.1/Atmos), screen_type (4K/Playhouse)
